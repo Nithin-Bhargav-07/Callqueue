@@ -1,0 +1,14 @@
+.git
+.venv
+.ruff_cache
+.DS_Store
+.env
+.env.*
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+*.db
+*.db-wal
+*.db-shm
+docs

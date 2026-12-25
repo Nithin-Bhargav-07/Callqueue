@@ -1,7 +1,6 @@
 # Callqueue
 
-An AI-assisted call management workspace for lending teams, built for the Finequs Engineering Internship Challenge.
-
+An AI-assisted call management workspace for lending teams
 Callqueue helps a telecaller decide who to contact next, record call outcomes, and turn unstructured conversation notes into editable follow-up suggestions. It combines deterministic lead prioritization with Gemini-powered information extraction, while keeping all final decisions under the caller's control.
 
 ![Callqueue dashboard](docs/images/dashboard.png)
@@ -303,10 +302,3 @@ The application is not a production lending system. It uses a single shared PIN,
 
 Future improvements would include authenticated lead ingestion with deduplication, schema migrations, revocable sessions and role-based access, distributed quota controls, monitoring, and appropriate privacy and audit controls before any real customer records are handled.
 
-## AI tool usage
-
-I used ChatGPT and OpenAI Codex as development assistants throughout this project. I provided the initial problem direction, system design and scope decisions and prioritized concurrency, data consistency, security, and graceful degradation based on the assignment's requirements.
-
-The tools assisted with implementation, code review, UI refinements, documentation, test development, and debugging. I evaluated the proposed approaches, reduced unnecessary complexity, reviewed the application behaviour, ran it locally and investigated and verified the live Gemini integration.
-
-AI assistance accelerated development, while the engineering decisions, validation, and responsibility for understanding the submitted implementation remained central to my workflow.
